@@ -105,18 +105,23 @@ APPS = [
     # ================= 分类：工具 =================
     {
         "name": "DeepSeek Harness",
-        "version": "0.2.0",          # CFBundleShortVersionString
-        "build": "8",                 # CFBundleVersion（bump 7→8，P3 源头击杀版）                 # CFBundleVersion
+        "version": "0.3.1",          # CFBundleShortVersionString
+        "build": "3",                 # CFBundleVersion
         "bid": "online.xkit.harness",
         "icon": f"{PAGES_BASE}/icons/dsh-icon-120.png",
         "desc": ("DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；"
                  "多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。"
-                 "一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。"),
-        "ipa": "https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa",
-        "size": "309KB",
-        "size_bytes": 316379,
-        "changelog": "v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。",
+                 "v0.3.1 修复主题桥自激循环（耗电 75%/小时、发热、卡顿的根因）。"
+                 "一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。"
+                 "SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e。"),
+        "ipa": "https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa",
+        "size": "310KB",
+        "size_bytes": 317145,
+        "changelog": ("v0.3.1（build 3）：修复主题桥双侧自激循环——native 无条件 evaluateJavaScript 推主题、"
+                      "页面 MutationObserver 回传、@Published 无同值短路再推，实测每秒上万次往返，"
+                      "导致发热卡顿、1 小时掉 75% 电；本次全部加幂等守卫（桥写入/回声忽略/监听收窄到自有属性）。"
+                      "SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e；覆盖安装无需删旧版。"),
         "author": "GM888888456",
         "category": "工具",
         "min_os": "17.0",

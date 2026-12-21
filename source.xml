@@ -370,15 +370,15 @@
 			<key>appName</key>
 			<string>DeepSeek Harness</string>
 			<key>appSize</key>
-			<string>309KB</string>
+			<string>310KB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>8</string>
+			<string>3</string>
 			<key>buildVersion</key>
-			<string>8</string>
+			<string>3</string>
 			<key>bundleID</key>
 			<string>online.xkit.harness</string>
 			<key>bundleId</key>
@@ -390,23 +390,23 @@
 			<key>category</key>
 			<string>工具</string>
 			<key>changelog</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>v0.3.1（build 3）：修复主题桥双侧自激循环——native 无条件 evaluateJavaScript 推主题、页面 MutationObserver 回传、@Published 无同值短路再推，实测每秒上万次往返，导致发热卡顿、1 小时掉 75% 电；本次全部加幂等守卫（桥写入/回声忽略/监听收窄到自有属性）。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e；覆盖安装无需删旧版。</string>
 			<key>desc</key>
-			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.1 修复主题桥自激循环（耗电 75%/小时、发热、卡顿的根因）。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e。</string>
 			<key>description</key>
-			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.1 修复主题桥自激循环（耗电 75%/小时、发热、卡顿的根因）。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>fileSize</key>
-			<string>309KB</string>
+			<string>310KB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -416,11 +416,11 @@
 			<key>identifier</key>
 			<string>online.xkit.harness</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>minOSVersion</key>
 			<string>17.0</string>
 			<key>minimumOSVersion</key>
@@ -428,31 +428,31 @@
 			<key>name</key>
 			<string>DeepSeek Harness</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>v0.3.1（build 3）：修复主题桥双侧自激循环——native 无条件 evaluateJavaScript 推主题、页面 MutationObserver 回传、@Published 无同值短路再推，实测每秒上万次往返，导致发热卡顿、1 小时掉 75% 电；本次全部加幂等守卫（桥写入/回声忽略/监听收窄到自有属性）。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e；覆盖安装无需删旧版。</string>
 			<key>size</key>
-			<string>309KB</string>
+			<string>310KB</string>
 			<key>sizeText</key>
-			<string>309KB</string>
+			<string>310KB</string>
 			<key>summary</key>
-			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.1 修复主题桥自激循环（耗电 75%/小时、发热、卡顿的根因）。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e。</string>
 			<key>title</key>
 			<string>DeepSeek Harness</string>
 			<key>update</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>v0.3.1（build 3）：修复主题桥双侧自激循环——native 无条件 evaluateJavaScript 推主题、页面 MutationObserver 回传、@Published 无同值短路再推，实测每秒上万次往返，导致发热卡顿、1 小时掉 75% 电；本次全部加幂等守卫（桥写入/回声忽略/监听收窄到自有属性）。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e；覆盖安装无需删旧版。</string>
 			<key>updateDescription</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>v0.3.1（build 3）：修复主题桥双侧自激循环——native 无条件 evaluateJavaScript 推主题、页面 MutationObserver 回传、@Published 无同值短路再推，实测每秒上万次往返，导致发热卡顿、1 小时掉 75% 电；本次全部加幂等守卫（桥写入/回声忽略/监听收窄到自有属性）。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e；覆盖安装无需删旧版。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>version</key>
-			<string>0.2.0</string>
+			<string>0.3.1</string>
 			<key>versionName</key>
-			<string>0.2.0</string>
+			<string>0.3.1</string>
 			<key>whatsNew</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>v0.3.1（build 3）：修复主题桥双侧自激循环——native 无条件 evaluateJavaScript 推主题、页面 MutationObserver 回传、@Published 无同值短路再推，实测每秒上万次往返，导致发热卡顿、1 小时掉 75% 电；本次全部加幂等守卫（桥写入/回声忽略/监听收窄到自有属性）。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e；覆盖安装无需删旧版。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -913,15 +913,15 @@
 			<key>appName</key>
 			<string>DeepSeek Harness</string>
 			<key>appSize</key>
-			<string>309KB</string>
+			<string>310KB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>8</string>
+			<string>3</string>
 			<key>buildVersion</key>
-			<string>8</string>
+			<string>3</string>
 			<key>bundleID</key>
 			<string>online.xkit.harness</string>
 			<key>bundleId</key>
@@ -933,23 +933,23 @@
 			<key>category</key>
 			<string>工具</string>
 			<key>changelog</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>v0.3.1（build 3）：修复主题桥双侧自激循环——native 无条件 evaluateJavaScript 推主题、页面 MutationObserver 回传、@Published 无同值短路再推，实测每秒上万次往返，导致发热卡顿、1 小时掉 75% 电；本次全部加幂等守卫（桥写入/回声忽略/监听收窄到自有属性）。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e；覆盖安装无需删旧版。</string>
 			<key>desc</key>
-			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.1 修复主题桥自激循环（耗电 75%/小时、发热、卡顿的根因）。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e。</string>
 			<key>description</key>
-			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.1 修复主题桥自激循环（耗电 75%/小时、发热、卡顿的根因）。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>fileSize</key>
-			<string>309KB</string>
+			<string>310KB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -959,11 +959,11 @@
 			<key>identifier</key>
 			<string>online.xkit.harness</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>minOSVersion</key>
 			<string>17.0</string>
 			<key>minimumOSVersion</key>
@@ -971,31 +971,31 @@
 			<key>name</key>
 			<string>DeepSeek Harness</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>v0.3.1（build 3）：修复主题桥双侧自激循环——native 无条件 evaluateJavaScript 推主题、页面 MutationObserver 回传、@Published 无同值短路再推，实测每秒上万次往返，导致发热卡顿、1 小时掉 75% 电；本次全部加幂等守卫（桥写入/回声忽略/监听收窄到自有属性）。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e；覆盖安装无需删旧版。</string>
 			<key>size</key>
-			<string>309KB</string>
+			<string>310KB</string>
 			<key>sizeText</key>
-			<string>309KB</string>
+			<string>310KB</string>
 			<key>summary</key>
-			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.1 修复主题桥自激循环（耗电 75%/小时、发热、卡顿的根因）。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e。</string>
 			<key>title</key>
 			<string>DeepSeek Harness</string>
 			<key>update</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>v0.3.1（build 3）：修复主题桥双侧自激循环——native 无条件 evaluateJavaScript 推主题、页面 MutationObserver 回传、@Published 无同值短路再推，实测每秒上万次往返，导致发热卡顿、1 小时掉 75% 电；本次全部加幂等守卫（桥写入/回声忽略/监听收窄到自有属性）。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e；覆盖安装无需删旧版。</string>
 			<key>updateDescription</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>v0.3.1（build 3）：修复主题桥双侧自激循环——native 无条件 evaluateJavaScript 推主题、页面 MutationObserver 回传、@Published 无同值短路再推，实测每秒上万次往返，导致发热卡顿、1 小时掉 75% 电；本次全部加幂等守卫（桥写入/回声忽略/监听收窄到自有属性）。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e；覆盖安装无需删旧版。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 			<key>version</key>
-			<string>0.2.0</string>
+			<string>0.3.1</string>
 			<key>versionName</key>
-			<string>0.2.0</string>
+			<string>0.3.1</string>
 			<key>whatsNew</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>v0.3.1（build 3）：修复主题桥双侧自激循环——native 无条件 evaluateJavaScript 推主题、页面 MutationObserver 回传、@Published 无同值短路再推，实测每秒上万次往返，导致发热卡顿、1 小时掉 75% 电；本次全部加幂等守卫（桥写入/回声忽略/监听收窄到自有属性）。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e；覆盖安装无需删旧版。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -1093,6 +1093,6 @@
 	<key>title</key>
 	<string>GM888888456 游戏源</string>
 	<key>updateDate</key>
-	<string>2026-12-18</string>
+	<string>2026-12-21</string>
 </dict>
 </plist>
