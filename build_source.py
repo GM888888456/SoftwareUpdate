@@ -58,6 +58,25 @@ APPS = [
         "category": "游戏",
         "min_os": "13.0",
     },
+    {
+        "name": "捕盗行纪 3.7.0 私服版 B1",
+        "version": "3.7.0",
+        "build": "1",
+        "bid": "com.endless.nightmare.bdxj.ios.cn",
+        "icon": f"{PAGES_BASE}/icons/budao-icon-120.png",
+        "desc": ("捕盗行纪：无尽噩梦第六部 3.7.0 私服版 B1（微小包 426MB，原包 3.15GB）：砍掉 1.1GB 旧 BuildinFiles 与 1331 个非启动 bundle，只留启动/UI/热更 429 个包；内置 BuildinFileManifest 同步裁到 429 项，其余资源由自建服务器下发（代理官方 CDN 并缓存）。吸血 10% 已打进远端热更包；登录 HTTP + Pitaya 大厅 entry 已通，后续 RPC 边测边补。客户端指 103.149.93.127:8450/8451；ldid 已签，全能签重签后安装；与官方同 BundleID，装前先卸官方版。SHA-256 8cbdcca95f9db27d96f3479a64663e463fb99fa43383d9fc08b0875a7a9f72e6。"),
+        "ipa": "https://github.com/GM888888456/BudaoXingji/releases/download/pvt-3.7.0-b1/budao_pvt_3.7.0_b1.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/BudaoXingji/releases/download/pvt-3.7.0-b1/budao_pvt_3.7.0_b1.ipa",
+        "size": "426MB",
+        "size_bytes": 445765990,
+        "changelog": ("B1：微小包 426MB（原 3.15GB）——删 1.1GB BuildinFiles 与 1331 个非启动 bundle，留 429 个启动/UI/热更包；"
+                      "资源服务器下发（代理官方 CDN + 缓存），内置清单裁到 429 项；吸血 10% 已打进远端 Assembly-CSharp；"
+                      "登录 HTTP + Pitaya 大厅 entry 已接；ldid 签名，重签安装；先卸官方版。"
+                      "SHA-256 8cbdcca95f9db27d96f3479a64663e463fb99fa43383d9fc08b0875a7a9f72e6；CFBundleVersion=1。"),
+        "author": "GM888888456",
+        "category": "游戏",
+        "min_os": "13.0",
+    },
     # ================= 分类：游戏（续） =================
     {
         "name": "晴空农场物语",

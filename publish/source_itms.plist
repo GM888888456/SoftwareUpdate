@@ -91,6 +91,46 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
+					<string>https://github.com/GM888888456/BudaoXingji/releases/download/pvt-3.7.0-b1/budao_pvt_3.7.0_b1.ipa</string>
+				</dict>
+				<dict>
+					<key>kind</key>
+					<string>full-size-image</string>
+					<key>needs-shine</key>
+					<true/>
+					<key>url</key>
+					<string>https://gm888888456.github.io/ios-source/icons/budao-icon-120.png</string>
+				</dict>
+				<dict>
+					<key>kind</key>
+					<string>display-image</string>
+					<key>needs-shine</key>
+					<true/>
+					<key>url</key>
+					<string>https://gm888888456.github.io/ios-source/icons/budao-icon-120.png</string>
+				</dict>
+			</array>
+			<key>metadata</key>
+			<dict>
+				<key>bundle-identifier</key>
+				<string>com.endless.nightmare.bdxj.ios.cn</string>
+				<key>bundle-version</key>
+				<string>3.7.0</string>
+				<key>kind</key>
+				<string>software</string>
+				<key>subtitle</key>
+				<string>游戏</string>
+				<key>title</key>
+				<string>捕盗行纪 3.7.0 私服版 B1</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>assets</key>
+			<array>
+				<dict>
+					<key>kind</key>
+					<string>software-package</string>
+					<key>url</key>
 					<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
 				</dict>
 				<dict>
