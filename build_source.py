@@ -24,12 +24,12 @@ APPS = [
         "build": "1",
         "bid": "com.rsg.MyheroApp.pvt",
         "icon": f"{PAGES_BASE}/icons/myhero-icon-120.png",
-        "desc": ("我的勇者 2.25.1 私服版 B1（免官方登录）：热更 DLL 伪造 R2 登录 + 自建服务器列表/TCP 登录服（103.149.93.127:8460/8461）；"
+        "desc": ("我的勇者 2.25.1 私服版 B1（免官方登录）：热更 DLL 伪造 R2 登录 + 自建服务器列表/TCP 登录服（103.149.93.127:8460/8461）；IPA 直链先走自建镜像（GitHub Release 同步后切回）；"
                  "模拟客户端已跑通 登录→角色列表→选角→心跳→ServerTime→首屏应答；资源 CDN 仍走官方（v0）；"
                  "未真机验证；未签名需重签（全能签/轻松签）；与官方共存 com.rsg.MyheroApp.pvt。"
                  "SHA-256 e2a89aca16f38a31d5808e36d8992e1304f60d98755a15b6d5b2677929db7bf2。"),
-        "ipa": "https://github.com/GM888888456/MyHero/releases/download/pvt-2.25.1-b1/myhero_pvt_2.25.1_b1.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/MyHero/releases/download/pvt-2.25.1-b1/myhero_pvt_2.25.1_b1.ipa",
+        "ipa": "http://103.149.93.127:8460/download/myhero_pvt_2.25.1_b1.ipa",
+        "proxy": "http://103.149.93.127:8460/download/myhero_pvt_2.25.1_b1.ipa",
         "size": "1.39GB",
         "size_bytes": 1492367638,
         "changelog": ("B1(v0 原型)：免官方 R2 登录；服务器列表/游戏 TCP 指向 103.149.93.127:8460/8461；"
