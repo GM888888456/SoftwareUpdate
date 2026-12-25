@@ -10,10 +10,10 @@
             "versionDescription": "B1(v0 原型)：免官方 R2 登录；服务器列表/游戏 TCP 指向 103.149.93.127:8460/8461；自建服支持登录、角色列表、选角、心跳、ServerTime、TownInit、MailGetInfo、DungeonChangeDungeon、VoiceAuth、CommonInitFinish；资源仍走官方 CDN；未签名需重签；未真机验证。SHA-256 e2a89aca16f38a31d5808e36d8992e1304f60d98755a15b6d5b2677929db7bf2。",
             "bundleId": "com.rsg.MyheroApp.pvt",
             "icon": "https://gm888888456.github.io/ios-source/icons/myhero-icon-120.png",
-            "downUrl": "http://103.149.93.127:8460/download/myhero_pvt_2.25.1_b1.ipa",
+            "downUrl": "https://github.com/GM888888456/MyHero/releases/download/pvt-2.25.1-b1/myhero_pvt_2.25.1_b1.ipa",
             "minIos": "15.0",
-            "githubProxyUrl": "http://103.149.93.127:8460/download/myhero_pvt_2.25.1_b1.ipa",
-            "ghProxyUrl": "http://103.149.93.127:8460/download/myhero_pvt_2.25.1_b1.ipa"
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/MyHero/releases/download/pvt-2.25.1-b1/myhero_pvt_2.25.1_b1.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/MyHero/releases/download/pvt-2.25.1-b1/myhero_pvt_2.25.1_b1.ipa"
         },
         {
             "name": "遗弃之地 0.1.78 B03 官方客户端+私服地址",
