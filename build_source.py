@@ -18,6 +18,28 @@ GH_PROXY = "https://gh-proxy.com/"
 # （如「遗弃之地 1.16 A4」），version/build 字段同步 CFBundleShortVersionString/CFBundleVersion。
 # 当前映射：build16=A1，build17-cave=A2，build18=A3（superseded），build19=A4（superseded），build20=A5（superseded），build21=A6。
 APPS = [
+    {
+        "name": "我的勇者 2.25.1 私服版 B1",
+        "version": "2.25.1",
+        "build": "1",
+        "bid": "com.rsg.MyheroApp.pvt",
+        "icon": f"{PAGES_BASE}/icons/myhero-icon-120.png",
+        "desc": ("我的勇者 2.25.1 私服版 B1（免官方登录）：热更 DLL 伪造 R2 登录 + 自建服务器列表/TCP 登录服（103.149.93.127:8460/8461）；"
+                 "模拟客户端已跑通 登录→角色列表→选角→心跳→ServerTime→首屏应答；资源 CDN 仍走官方（v0）；"
+                 "未真机验证；未签名需重签（全能签/轻松签）；与官方共存 com.rsg.MyheroApp.pvt。"
+                 "SHA-256 e2a89aca16f38a31d5808e36d8992e1304f60d98755a15b6d5b2677929db7bf2。"),
+        "ipa": "https://github.com/GM888888456/MyHero/releases/download/pvt-2.25.1-b1/myhero_pvt_2.25.1_b1.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/MyHero/releases/download/pvt-2.25.1-b1/myhero_pvt_2.25.1_b1.ipa",
+        "size": "1.39GB",
+        "size_bytes": 1492367638,
+        "changelog": ("B1(v0 原型)：免官方 R2 登录；服务器列表/游戏 TCP 指向 103.149.93.127:8460/8461；"
+                      "自建服支持登录、角色列表、选角、心跳、ServerTime、TownInit、MailGetInfo、DungeonChangeDungeon、VoiceAuth、CommonInitFinish；"
+                      "资源仍走官方 CDN；未签名需重签；未真机验证。"
+                      "SHA-256 e2a89aca16f38a31d5808e36d8992e1304f60d98755a15b6d5b2677929db7bf2。"),
+        "author": "GM888888456",
+        "category": "游戏",
+        "min_os": "15.0",
+    },
     # ================= 分类：游戏 =================
         {
         "name": "遗弃之地 0.1.78 B03 官方客户端+私服地址",
