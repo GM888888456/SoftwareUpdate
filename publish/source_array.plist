@@ -34,13 +34,13 @@
 		<key>description</key>
 		<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.1 修复主题桥自激循环（耗电 75%/小时、发热、卡顿的根因）。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e。</string>
 		<key>downloadUrl</key>
-		<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-12/DeepSeekHarness.ipa</string>
+		<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 		<key>icon</key>
 		<string>https://gm888888456.github.io/SoftwareUpdate/icons/dsh-icon-120.png</string>
 		<key>iconUrl</key>
 		<string>https://gm888888456.github.io/SoftwareUpdate/icons/dsh-icon-120.png</string>
 		<key>ipa</key>
-		<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-12/DeepSeekHarness.ipa</string>
+		<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-12/DeepSeek-Harness.ipa</string>
 		<key>name</key>
 		<string>DeepSeek Harness</string>
 		<key>size</key>
