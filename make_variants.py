@@ -99,7 +99,7 @@ def main():
     # 5. source.json：对齐真实 ESign schema，主推源
     with open("publish/source.json", "w", encoding="utf-8") as f:
         json.dump({"name": "GM888888456 游戏源",
-                   "identifier": "com.gm888888456.ios-source",
+                   "identifier": "com.gm888888456.SoftwareUpdate",
                    "sourceURL": SOURCE_URL,
                    "sourceicon": APPS[0]["icon"], "iconURL": APPS[0]["icon"],
                    "tintColor": TINT,

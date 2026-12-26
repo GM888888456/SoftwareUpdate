@@ -8,7 +8,7 @@
 """
 import plistlib, sys, datetime
 
-PAGES_BASE = "https://gm888888456.github.io/ios-source"
+PAGES_BASE = "https://gm888888456.github.io/SoftwareUpdate"
 # 国内下载加速代理（实测 gh-proxy.com 200+字节一致）；github 字段保留原始直链作别名
 GH_PROXY = "https://gh-proxy.com/"
 
@@ -19,18 +19,18 @@ GH_PROXY = "https://gh-proxy.com/"
 # 当前映射：build16=A1，build17-cave=A2，build18=A3（superseded），build19=A4（superseded），build20=A5（superseded），build21=A6。
 APPS = [
     # ================= 分类：游戏 =================
-        {
-        "name": "遗弃之地 0.1.78 B03 官方客户端+私服地址",
-        "version": "0.1.78",
-        "build": "3",
+    {
+        "name": "遗弃之地 0.1.83 完整版（私服）",
+        "version": "0.1.83",
+        "build": "17",
         "bid": "com.hortor.yqzd.pvt",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 0.1.78（B03 · 私服版 · 官方客户端方案）：改用官方 v1.0.16 原版客户端 JS（main/load-manifest/sdk/adapter/env/settings 仅把地址指向私服，已移除定制启动链/看门狗/bootlog/超时改造），基座保留 b81 原生 AppSDK 地址重定向与可达性补丁；服务端对齐官方 CDN 增加 gzip 下发（resources config 387KB→123KB、game 脚本 9.9MB→2.4MB、manifest 0.8KB），并恢复官方远端 main/game 脚本。账号密码登录私服；未签名，安装前需重签；版本计数 B03，覆盖安装请先删除旧版。SHA-256 40550faae0821ca39ff80b6a7fb80c5162d8ecb476b855cc2de26c22d652a530；CFBundleVersion=3；BundleID com.hortor.yqzd.pvt。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b03/yqzd_pvt_v0.1.78_b03.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b03/yqzd_pvt_v0.1.78_b03.ipa",
-        "size": "37MB",
-        "size_bytes": 38890071,
-        "changelog": ("build B03（0.1.78）：官方原版客户端 JS + 仅地址指向私服；服务端 gzip 对齐官方 CDN；恢复官方远端 main/game 脚本；未签名需重签；覆盖安装先删除旧版。SHA-256 40550faae0821ca39ff80b6a7fb80c5162d8ecb476b855cc2de26c22d652a530。"),
+        "desc": ("遗弃之地 0.1.83 完整版（私服 b17）：0.1.83 全套最新客户端——新登录界面（内置 main 版本 8ca0e）+ 新 UI/资源/配置（game 6f587、config 1223g、resources 4dec12、21 个 0.1.83 新 UI 等）+ 冬至活动（6101–6110）；新包内置 settings 的 bundleVers 全部同步 0.1.83 最新版本（旧包内置 settings 固定加载旧 main 6585a，导致登录界面一直是老版，本包已修复）。未签名需重签；覆盖安装请先删除旧版。SHA-256 bbe9429853e61d17790f038959660ecedff34730faea0b0bd5854afc9a4fc204；CFBundleVersion=17；BundleID com.hortor.yqzd.pvt。"),
+        "ipa": "https://github.com/GM888888456/AbandonedPlace/releases/download/pvt-v1.0.16-b17-083/yqzd_pvt_v1.0.16_b17_083.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedPlace/releases/download/pvt-v1.0.16-b17-083/yqzd_pvt_v1.0.16_b17_083.ipa",
+        "size": "36MB",
+        "size_bytes": 37762783,
+        "changelog": ("b17（0.1.83 完整版）：新登录界面（内置 main=8ca0e）+ 全套 0.1.83 资源/UI/配置/冬至活动（6101–6110）；内置 settings 的 bundleVers 同步最新；未签名需重签；覆盖安装请先删除旧版。SHA-256 bbe9429853e61d17790f038959660ecedff34730faea0b0bd5854afc9a4fc204。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
