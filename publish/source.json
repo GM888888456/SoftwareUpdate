@@ -37,10 +37,10 @@
       "build": "3",
       "versionDate": "2026-12-12T21:00:00+08:00",
       "versionDescription": "v0.3.1（build 3）：修复主题桥双侧自激循环——native 无条件 evaluateJavaScript 推主题、页面 MutationObserver 回传、@Published 无同值短路再推，实测每秒上万次往返，导致发热卡顿、1 小时掉 75% 电；本次全部加幂等守卫（桥写入/回声忽略/监听收窄到自有属性）。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e；覆盖安装无需删旧版。",
-      "downloadURL": "https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa",
-      "githubURL": "https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa",
-      "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa",
-      "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa",
+      "downloadURL": "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-12/DeepSeekHarness.ipa",
+      "githubURL": "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-12/DeepSeekHarness.ipa",
+      "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-12/DeepSeekHarness.ipa",
+      "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-12/DeepSeekHarness.ipa",
       "localizedDescription": "DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.1 修复主题桥自激循环（耗电 75%/小时、发热、卡顿的根因）。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e。",
       "iconURL": "https://gm888888456.github.io/SoftwareUpdate/icons/dsh-icon-120.png",
       "tintColor": "E74C3C",
@@ -49,7 +49,7 @@
       "type": 1,
       "bundleId": "online.xkit.harness",
       "icon": "https://gm888888456.github.io/SoftwareUpdate/icons/dsh-icon-120.png",
-      "downUrl": "https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa",
+      "downUrl": "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-12/DeepSeekHarness.ipa",
       "minIos": "17.0"
     }
   ]
