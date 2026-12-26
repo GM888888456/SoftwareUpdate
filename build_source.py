@@ -50,8 +50,8 @@ APPS = [
                  "v0.3.1 修复主题桥自激循环（耗电 75%/小时、发热、卡顿的根因）。"
                  "一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。"
                  "SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e。"),
-        "ipa": "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-12/DeepSeek-Harness.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-12/DeepSeek-Harness.ipa",
+        "ipa": "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-12/DeepSeekHarness.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-12/DeepSeekHarness.ipa",
         "size": "310KB",
         "size_bytes": 317145,
         "changelog": ("v0.3.1（build 3）：修复主题桥双侧自激循环——native 无条件 evaluateJavaScript 推主题、"
