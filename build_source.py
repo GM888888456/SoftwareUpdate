@@ -18,28 +18,6 @@ GH_PROXY = "https://gh-proxy.com/"
 # （如「遗弃之地 1.16 A4」），version/build 字段同步 CFBundleShortVersionString/CFBundleVersion。
 # 当前映射：build16=A1，build17-cave=A2，build18=A3（superseded），build19=A4（superseded），build20=A5（superseded），build21=A6。
 APPS = [
-    {
-        "name": "我的勇者 2.25.1 私服版 B1",
-        "version": "2.25.1",
-        "build": "1",
-        "bid": "com.rsg.MyheroApp.pvt",
-        "icon": f"{PAGES_BASE}/icons/myhero-icon-120.png",
-        "desc": ("我的勇者 2.25.1 私服版 B1（免官方登录）：热更 DLL 伪造 R2 登录 + 自建服务器列表/TCP 登录服（103.149.93.127:8460/8461）；"
-                 "模拟客户端已跑通 登录→角色列表→选角→心跳→ServerTime→首屏应答；资源 CDN 仍走官方（v0）；"
-                 "未真机验证；未签名需重签（全能签/轻松签）；与官方共存 com.rsg.MyheroApp.pvt。"
-                 "SHA-256 e2a89aca16f38a31d5808e36d8992e1304f60d98755a15b6d5b2677929db7bf2。"),
-        "ipa": "https://github.com/GM888888456/MyHero/releases/download/pvt-2.25.1-b1/myhero_pvt_2.25.1_b1.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/MyHero/releases/download/pvt-2.25.1-b1/myhero_pvt_2.25.1_b1.ipa",
-        "size": "1.39GB",
-        "size_bytes": 1492367638,
-        "changelog": ("B1(v0 原型)：免官方 R2 登录；服务器列表/游戏 TCP 指向 103.149.93.127:8460/8461；"
-                      "自建服支持登录、角色列表、选角、心跳、ServerTime、TownInit、MailGetInfo、DungeonChangeDungeon、VoiceAuth、CommonInitFinish；"
-                      "资源仍走官方 CDN；未签名需重签；未真机验证。"
-                      "SHA-256 e2a89aca16f38a31d5808e36d8992e1304f60d98755a15b6d5b2677929db7bf2。"),
-        "author": "GM888888456",
-        "category": "游戏",
-        "min_os": "15.0",
-    },
     # ================= 分类：游戏 =================
         {
         "name": "遗弃之地 0.1.78 B03 官方客户端+私服地址",
@@ -76,25 +54,6 @@ APPS = [
                       "聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；"
                       "启动失败保留加载页并显示卡点；未签名包需重签安装；"
                       "sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。"),
-        "author": "GM888888456",
-        "category": "游戏",
-        "min_os": "13.0",
-    },
-    {
-        "name": "捕盗行纪 3.7.0 私服版 B1",
-        "version": "3.7.0",
-        "build": "1",
-        "bid": "com.endless.nightmare.bdxj.ios.cn",
-        "icon": f"{PAGES_BASE}/icons/budao-icon-120.png",
-        "desc": ("捕盗行纪：无尽噩梦第六部 3.7.0 私服版 B1（微小包 426MB，原包 3.15GB）：砍掉 1.1GB 旧 BuildinFiles 与 1331 个非启动 bundle，只留启动/UI/热更 429 个包；内置 BuildinFileManifest 同步裁到 429 项，其余资源由自建服务器下发（代理官方 CDN 并缓存）。吸血 10% 已打进远端热更包；登录 HTTP + Pitaya 大厅 entry 已通，后续 RPC 边测边补。客户端指 103.149.93.127:8450/8451；ldid 已签，全能签重签后安装；与官方同 BundleID，装前先卸官方版。SHA-256 8cbdcca95f9db27d96f3479a64663e463fb99fa43383d9fc08b0875a7a9f72e6。"),
-        "ipa": "https://github.com/GM888888456/BudaoXingji/releases/download/pvt-3.7.0-b1/budao_pvt_3.7.0_b1.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/BudaoXingji/releases/download/pvt-3.7.0-b1/budao_pvt_3.7.0_b1.ipa",
-        "size": "426MB",
-        "size_bytes": 445765990,
-        "changelog": ("B1：微小包 426MB（原 3.15GB）——删 1.1GB BuildinFiles 与 1331 个非启动 bundle，留 429 个启动/UI/热更包；"
-                      "资源服务器下发（代理官方 CDN + 缓存），内置清单裁到 429 项；吸血 10% 已打进远端 Assembly-CSharp；"
-                      "登录 HTTP + Pitaya 大厅 entry 已接；ldid 签名，重签安装；先卸官方版。"
-                      "SHA-256 8cbdcca95f9db27d96f3479a64663e463fb99fa43383d9fc08b0875a7a9f72e6；CFBundleVersion=1。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",

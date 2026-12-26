@@ -6,30 +6,6 @@
 	<array>
 		<dict>
 			<key>bundleIdentifier</key>
-			<string>com.rsg.MyheroApp.pvt</string>
-			<key>desc</key>
-			<string>我的勇者 2.25.1 私服版 B1（免官方登录）：热更 DLL 伪造 R2 登录 + 自建服务器列表/TCP 登录服（103.149.93.127:8460/8461）；模拟客户端已跑通 登录→角色列表→选角→心跳→ServerTime→首屏应答；资源 CDN 仍走官方（v0）；未真机验证；未签名需重签（全能签/轻松签）；与官方共存 com.rsg.MyheroApp.pvt。SHA-256 e2a89aca16f38a31d5808e36d8992e1304f60d98755a15b6d5b2677929db7bf2。</string>
-			<key>description</key>
-			<string>我的勇者 2.25.1 私服版 B1（免官方登录）：热更 DLL 伪造 R2 登录 + 自建服务器列表/TCP 登录服（103.149.93.127:8460/8461）；模拟客户端已跑通 登录→角色列表→选角→心跳→ServerTime→首屏应答；资源 CDN 仍走官方（v0）；未真机验证；未签名需重签（全能签/轻松签）；与官方共存 com.rsg.MyheroApp.pvt。SHA-256 e2a89aca16f38a31d5808e36d8992e1304f60d98755a15b6d5b2677929db7bf2。</string>
-			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/MyHero/releases/download/pvt-2.25.1-b1/myhero_pvt_2.25.1_b1.ipa</string>
-			<key>icon</key>
-			<string>https://gm888888456.github.io/ios-source/icons/myhero-icon-120.png</string>
-			<key>iconUrl</key>
-			<string>https://gm888888456.github.io/ios-source/icons/myhero-icon-120.png</string>
-			<key>ipa</key>
-			<string>https://github.com/GM888888456/MyHero/releases/download/pvt-2.25.1-b1/myhero_pvt_2.25.1_b1.ipa</string>
-			<key>name</key>
-			<string>我的勇者 2.25.1 私服版 B1</string>
-			<key>size</key>
-			<string>1.39GB</string>
-			<key>version</key>
-			<string>2.25.1</string>
-			<key>versionName</key>
-			<string>2.25.1</string>
-		</dict>
-		<dict>
-			<key>bundleIdentifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>desc</key>
 			<string>遗弃之地 0.1.78（B03 · 私服版 · 官方客户端方案）：改用官方 v1.0.16 原版客户端 JS（main/load-manifest/sdk/adapter/env/settings 仅把地址指向私服，已移除定制启动链/看门狗/bootlog/超时改造），基座保留 b81 原生 AppSDK 地址重定向与可达性补丁；服务端对齐官方 CDN 增加 gzip 下发（resources config 387KB→123KB、game 脚本 9.9MB→2.4MB、manifest 0.8KB），并恢复官方远端 main/game 脚本。账号密码登录私服；未签名，安装前需重签；版本计数 B03，覆盖安装请先删除旧版。SHA-256 40550faae0821ca39ff80b6a7fb80c5162d8ecb476b855cc2de26c22d652a530；CFBundleVersion=3；BundleID com.hortor.yqzd.pvt。</string>
@@ -75,30 +51,6 @@
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
-		</dict>
-		<dict>
-			<key>bundleIdentifier</key>
-			<string>com.endless.nightmare.bdxj.ios.cn</string>
-			<key>desc</key>
-			<string>捕盗行纪：无尽噩梦第六部 3.7.0 私服版 B1（微小包 426MB，原包 3.15GB）：砍掉 1.1GB 旧 BuildinFiles 与 1331 个非启动 bundle，只留启动/UI/热更 429 个包；内置 BuildinFileManifest 同步裁到 429 项，其余资源由自建服务器下发（代理官方 CDN 并缓存）。吸血 10% 已打进远端热更包；登录 HTTP + Pitaya 大厅 entry 已通，后续 RPC 边测边补。客户端指 103.149.93.127:8450/8451；ldid 已签，全能签重签后安装；与官方同 BundleID，装前先卸官方版。SHA-256 8cbdcca95f9db27d96f3479a64663e463fb99fa43383d9fc08b0875a7a9f72e6。</string>
-			<key>description</key>
-			<string>捕盗行纪：无尽噩梦第六部 3.7.0 私服版 B1（微小包 426MB，原包 3.15GB）：砍掉 1.1GB 旧 BuildinFiles 与 1331 个非启动 bundle，只留启动/UI/热更 429 个包；内置 BuildinFileManifest 同步裁到 429 项，其余资源由自建服务器下发（代理官方 CDN 并缓存）。吸血 10% 已打进远端热更包；登录 HTTP + Pitaya 大厅 entry 已通，后续 RPC 边测边补。客户端指 103.149.93.127:8450/8451；ldid 已签，全能签重签后安装；与官方同 BundleID，装前先卸官方版。SHA-256 8cbdcca95f9db27d96f3479a64663e463fb99fa43383d9fc08b0875a7a9f72e6。</string>
-			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/BudaoXingji/releases/download/pvt-3.7.0-b1/budao_pvt_3.7.0_b1.ipa</string>
-			<key>icon</key>
-			<string>https://gm888888456.github.io/ios-source/icons/budao-icon-120.png</string>
-			<key>iconUrl</key>
-			<string>https://gm888888456.github.io/ios-source/icons/budao-icon-120.png</string>
-			<key>ipa</key>
-			<string>https://github.com/GM888888456/BudaoXingji/releases/download/pvt-3.7.0-b1/budao_pvt_3.7.0_b1.ipa</string>
-			<key>name</key>
-			<string>捕盗行纪 3.7.0 私服版 B1</string>
-			<key>size</key>
-			<string>426MB</string>
-			<key>version</key>
-			<string>3.7.0</string>
-			<key>versionName</key>
-			<string>3.7.0</string>
 		</dict>
 		<dict>
 			<key>bundleIdentifier</key>
