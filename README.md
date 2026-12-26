@@ -2,21 +2,19 @@
 
 在 **全能签** 或 **轻松签** 里「添加源」，**优先填这个（JSON，对齐真实公开源 schema）**：
 
-```
-https://gm888888456.github.io/SoftwareUpdate/source.json
-```
+    https://gm888888456.github.io/SoftwareUpdate/source.json
 
 若仍报「添加失败」，按顺序逐个试下面的变体（结构不同，IPA/图标相同）：
 
 | 顺序 | URL | 结构 | 说明 |
 |---|---|---|---|
-| 1 | `source.json` | 顶层 dict + `apps` | ESign schema JSON（挖自 634 应用公开源，README 明说轻松签/全能签格式）+ 全能签方言别名键 |
-| 2 | `source_qnq.json` | 顶层 dict + `apps` | 全能签自建源 `appstore.json` 方言逐字对齐（bundleId/downUrl/icon/minIos/type="4"） |
-| 3 | `source_apps.plist` | 顶层 dict + `apps` | plist 干净标准键 |
-| 4 | `source.plist` | 顶层 dict + `apps`+`appList` | plist 全别名版（最初版） |
-| 5 | `source_list.plist` | 顶层 dict + `list`/`data`/`source`/`items` | plist 包装键变体 |
-| 6 | `source_array.plist` | 顶层直接数组 | plist 裸数组 |
-| 7 | `source_itms.plist` | `items`→`assets`/`metadata` | itms-services 企业分发清单（OTA 安装用，非源格式） |
+| 1 | source.json | 顶层 dict + apps | ESign schema JSON + 全能签方言别名键 |
+| 2 | source_qnq.json | 顶层 dict + apps | 全能签自建源 appstore.json 方言逐字对齐（bundleId/downUrl/icon/minIos/type="4"） |
+| 3 | source_apps.plist | 顶层 dict + apps | plist 干净标准键 |
+| 4 | source.plist | 顶层 dict + apps+appList | plist 全别名版 |
+| 5 | source_list.plist | 顶层 dict + list/data/source/items | plist 包装键变体 |
+| 6 | source_array.plist | 顶层直接数组 | plist 裸数组 |
+| 7 | source_itms.plist | items→assets/metadata | itms-services 企业分发清单（OTA 安装用，非源格式） |
 
 ## 添加源步骤
 
@@ -30,34 +28,18 @@ https://gm888888456.github.io/SoftwareUpdate/source.json
 
 | 应用 | 版本 | Bundle ID | 大小 | IPA |
 |---|---|---|---|---|
-| 遗弃之地 0.1.83 完整版（b17 · 私服）· 游戏 | 0.1.83 (build 17 · 未签名需重签) | com.hortor.yqzd.pvt | 36MB | [yqzd_pvt_v1.0.16_b17_083.ipa](https://github.com/GM888888456/AbandonedPlace/releases/download/pvt-v1.0.16-b17-083/yqzd_pvt_v1.0.16_b17_083.ipa) |
-| 晴空农场物语（简中+真横屏 v8）· 游戏 | 2.0.0 (build 8) | com.kairosoft.gm103E | 13MB | [PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa](https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa) |
-| 亡灵杀手：夏侯惇（arm64 移植）· 游戏 | 3.3.0.5 | com.nhncorp.skundeadck | 66MB | [UndeadSlayer_ios_port.ipa](https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa) |
-| DeepSeek Harness（复刻版）· 工具 | 0.2.0 | online.xkit.harness | 310KB | [DeepSeek-Harness.ipa](https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa) |
-| Astrbot iOS · 工具 | 0.1.0 | com.shaobo.astrbotconsole | 126KB | [Astrbot-iOS.ipa](https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa) |
+| 遗弃之地 0.1.83 完整版（私服）· 游戏 | 0.1.83 (build 17 · 未签名需重签) | com.hortor.yqzd.pvt | 36MB | [yqzd_pvt_v1.0.16_b17_083.ipa](https://github.com/GM888888456/AbandonedPlace/releases/download/pvt-v1.0.16-b17-083/yqzd_pvt_v1.0.16_b17_083.ipa) |
+| DeepSeek Harness（复刻版）· 工具 | 0.3.1 (build 3) | online.xkit.harness | 310KB | [DeepSeek-Harness.ipa](https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-12/DeepSeek-Harness.ipa) |
 
 > 遗弃之地 0.1.83 完整版（b17）：新登录界面（内置 main=8ca0e）+ 全套 0.1.83 资源/UI/配置 + 冬至活动（6101–6110）；内置 settings 的 bundleVers 同步最新；未签名包需重签；覆盖安装请先删除旧版。SHA-256 bbe9429853e61d17790f038959660ecedff34730faea0b0bd5854afc9a4fc204。
-> 晴空农场物语 v8：横屏对因修复（真旋转走独立配置机制 CheckScreenRotation/CONFIG_ORIENTATION；强制点组合最大化：orientation 双字段+静态初值=4+autorotate 权限全开）+1326 条界面串简中；CFBundleVersion bump 至 8；取代 v7/v6/v5/v4/v3/v2/v1 旧版。arm64，ldid 重签。
-> ⚠ 亡灵杀手：此包曾在部分设备安装失败（install-fail）；若装不上请更换签名工具/证书重试或等修复。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 无法安装，不收录。
+> DeepSeek Harness 0.3.1（build 3）：修复主题桥双侧自激循环；arm64，iOS 17+。
 
 ## 下载链接说明
 
-源内主 `downloadUrl`/`downloadURL`/`downUrl` = **GitHub 原始直链**（有代理的用户走代理直连 github.com 更快）；
-`githubProxyUrl`/`ghProxyUrl` 别名字段保留 `https://gh-proxy.com/<直链>` 代理链接（实测国内 200 且字节一致），
-供未开代理或直链不通时回退。
-
-## 字段说明
-
-`source.plist` 为苹果 Property List（XML）格式，每个应用放在 `apps` 数组里，
-关键字段均带别名（`name`/`title`/`appName`、`ipa`/`downloadUrl`/`downloadURL`/`installUrl`…），
-兼容不同版本全能签/轻松签的解析键名。
-
-## 规划清单（陆续追加）
-
-- **游戏**：遗弃之地 1.16 A4 / build 19（已挂，KSCrash __bss 重叠修复）· 晴空农场物语 v8（已挂）· 亡灵杀手（已挂，install-fail 待修）
-- **工具**：DeepSeek Harness（已挂）· AstrBot 控制台（已挂）
+源内主 downloadUrl/downloadURL/downUrl = **GitHub 原始直链**（有代理的用户走代理直连 github.com 更快）；
+githubProxyUrl/ghProxyUrl 别名字段保留 https://gh-proxy.com/<直链> 代理链接，供未开代理或直链不通时回退。
 
 ## 更新方式
 
-仓库根目录 `build_source.py` 是源的生成脚本：在 `APPS` 列表里追加应用条目，
-重跑脚本生成 `source.plist`，提交推送即可（Pages 自动重新发布，App 内下拉刷新源即可看到）。
+仓库根目录 build_source.py 是源的生成脚本：在 APPS 列表里追加应用条目，
+重跑 build_source.py 与 make_variants.py 生成全变体文件，提交推送即可（Pages 自动重新发布，App 内下拉刷新源即可看到）。

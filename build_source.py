@@ -35,73 +35,9 @@ APPS = [
         "category": "游戏",
         "min_os": "13.0",
     },
-{
-        "name": "遗弃之地 本地版",
-        "version": "1.0.16",
-        "build": "34",
-        "bid": "com.hortor.yqzd.local",
-        "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 本地版（单机）build34 slim46：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；"
-                 "补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；"
-                 "新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；"
-                 "无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；"
-                 "sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim46.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim46.ipa",
-        "size": "416MB",
-        "size_bytes": 435939029,
-        "changelog": ("本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；"
-                      "聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；"
-                      "启动失败保留加载页并显示卡点；未签名包需重签安装；"
-                      "sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。"),
-        "author": "GM888888456",
-        "category": "游戏",
-        "min_os": "13.0",
-    },
     # ================= 分类：游戏（续） =================
-    {
-        "name": "晴空农场物语",
-        "version": "2.0.0",          # CFBundleShortVersionString
-        "build": "8",                 # CFBundleVersion（bump 7→8）
-        "bid": "com.kairosoft.gm103E",
-        "icon": f"{PAGES_BASE}/icons/ph-icon-120.png",
-        "desc": ("晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走"
-                 "独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；"
-                 "v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。"
-                 "1326 条简中保留。CFBundleVersion bump 至 8。"
-                 "arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。"),
-        "ipa": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa",
-        "size": "13MB",
-        "size_bytes": 13443249,
-        "changelog": ("v8：横屏对因修复（真旋转走独立配置机制；强制点组合最大化：orientation 双字段+"
-                      "静态初值=4+autorotate 权限全开）+1326 条简中；CFBundleVersion bump 至 8；"
-                      "取代 v7/v6/v5/v4/v3/v2/v1 旧版。"),
-        "author": "GM888888456",
-        "category": "游戏",
-        "min_os": "7.0",             # 包内 Info.plist MinimumOSVersion 声明值
-    },
     # 亡灵杀手（install-fail 待修，修好后加回，category 游戏）
 
-    {
-        "name": "亡灵杀手：夏侯惇",
-        "version": "3.3.0.5",        # CFBundleShortVersionString
-        "build": "41",                 # CFBundleVersion
-        "bid": "com.nhncorp.skundeadck",
-        "icon": f"{PAGES_BASE}/icons/us-icon-120.png",
-        "desc": ("亡灵杀手：夏侯惇 arm64 破解移植版（UnityFramework 合并，v3.3.0.5 build 41，免费内购）。"
-                 "ios-port-v2 修复版：已清零 UnityFramework/主程序旧内嵌签名（修复 embedded 签名校验失败），"
-                 "并内置 AppIcon 60x60@2x/@3x 与 CFBundleIcons（不再是白图标）。官方解密包 v1.0.1 为 32 位 armv7，iOS 11+ 无法安装，不收录。"),
-        "ipa": "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2c_fixed.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2c_fixed.ipa",
-        "size": "65MB",
-        "size_bytes": 67548654,
-        "changelog": ("ios-port-v2c：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2，签名块紧贴 linkedit 无尾部填充）；"
-                      "补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。"),
-        "author": "GM888888456",
-        "category": "游戏",
-        "min_os": "13.0",
-    },
     # ================= 分类：工具 =================
     {
         "name": "DeepSeek Harness",
@@ -122,23 +58,6 @@ APPS = [
                       "页面 MutationObserver 回传、@Published 无同值短路再推，实测每秒上万次往返，"
                       "导致发热卡顿、1 小时掉 75% 电；本次全部加幂等守卫（桥写入/回声忽略/监听收窄到自有属性）。"
                       "SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e；覆盖安装无需删旧版。"),
-        "author": "GM888888456",
-        "category": "工具",
-        "min_os": "17.0",
-    },
-    {
-        "name": "AstrBot 控制台",
-        "version": "0.1.0",          # CFBundleShortVersionString
-        "build": "8",                 # CFBundleVersion（bump 7→8，P3 源头击杀版）                 # CFBundleVersion
-        "bid": "com.shaobo.astrbotconsole",
-        "icon": f"{PAGES_BASE}/icons/astrbot-icon-120.png",
-        "desc": ("AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，"
-                 "管理会话与插件。arm64，iOS 17+。"),
-        "ipa": "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
-        "size": "126KB",
-        "size_bytes": 129105,
-        "changelog": "v0.1.0：源内首个版本。",
         "author": "GM888888456",
         "category": "工具",
         "min_os": "17.0",
