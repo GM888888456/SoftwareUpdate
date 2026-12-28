@@ -28,10 +28,10 @@
 
 | 应用 | 版本 | Bundle ID | 大小 | IPA |
 |---|---|---|---|---|
-| 遗弃之地 0.1.83 完整版（私服）· 游戏 | 0.1.83 (build 17 · 未签名需重签) | com.hortor.yqzd.pvt | 36MB | [yqzd_pvt_v1.0.16_b17_083.ipa](https://github.com/GM888888456/AbandonedPlace/releases/download/pvt-v1.0.16-b17-083/yqzd_pvt_v1.0.16_b17_083.ipa) |
+| 遗弃之地 0.1.83 完整版（镜像服）· 游戏 | 0.1.83 (build 18 · 未签名需重签) | com.hortor.abandonedplace.pvt | 36MB | [AbandonedPlace_v1.0.16_b18_083.ipa](https://github.com/GM888888456/AbandonedPlace/releases/download/v1.0.16-b18-083/AbandonedPlace_v1.0.16_b18_083.ipa) |
 | DeepSeek Harness（复刻版）· 工具 | 0.3.1 (build 3) | online.xkit.harness | 310KB | [DeepSeekHarness.ipa](https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-12/DeepSeekHarness.ipa) |
 
-> 遗弃之地 0.1.83 完整版（b17）：新登录界面（内置 main=8ca0e）+ 全套 0.1.83 资源/UI/配置 + 冬至活动（6101–6110）；内置 settings 的 bundleVers 同步最新；未签名包需重签；覆盖安装请先删除旧版。SHA-256 bbe9429853e61d17790f038959660ecedff34730faea0b0bd5854afc9a4fc204。
+> 遗弃之地 0.1.83 完整版（b18）：指向新服务器 36.139.112.191:8088 的全新客户端（内置 main 8ca0r / game 6f589）；0.1.83 全套 0.1.83 资源/UI/配置 + 冬至活动（6101–6110）；内置 settings 的 bundleVers 同步最新；未签名包需重签；覆盖安装请先删除旧版。SHA-256 7b31a4a53cc9eadf767f1da91b71a177d0ea628ff11b94eb8a8a418f2b0f3529。
 > DeepSeek Harness 0.3.1（build 3）：修复主题桥双侧自激循环；arm64，iOS 17+。
 
 ## 下载链接说明

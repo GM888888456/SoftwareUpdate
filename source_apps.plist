@@ -6,21 +6,21 @@
 	<array>
 		<dict>
 			<key>bundleIdentifier</key>
-			<string>com.hortor.yqzd.pvt</string>
+			<string>com.hortor.abandonedplace.pvt</string>
 			<key>desc</key>
-			<string>遗弃之地 0.1.83 完整版（私服 b17）：0.1.83 全套最新客户端——新登录界面（内置 main 版本 8ca0e）+ 新 UI/资源/配置（game 6f587、config 1223g、resources 4dec12、21 个 0.1.83 新 UI 等）+ 冬至活动（6101–6110）；新包内置 settings 的 bundleVers 全部同步 0.1.83 最新版本（旧包内置 settings 固定加载旧 main 6585a，导致登录界面一直是老版，本包已修复）。未签名需重签；覆盖安装请先删除旧版。SHA-256 bbe9429853e61d17790f038959660ecedff34730faea0b0bd5854afc9a4fc204；CFBundleVersion=17；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.83 完整版（镜像服 b18）：指向新服务器 36.139.112.191:8088 的全新客户端（内置 main 8ca0r / game 6f589）；0.1.83 全套最新资源/UI/配置 + 冬至活动（6101–6110）。未签名需重签；覆盖安装请先删除旧版。SHA-256 7b31a4a53cc9eadf767f1da91b71a177d0ea628ff11b94eb8a8a418f2b0f3529；CFBundleVersion=18；BundleID com.hortor.abandonedplace.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 0.1.83 完整版（私服 b17）：0.1.83 全套最新客户端——新登录界面（内置 main 版本 8ca0e）+ 新 UI/资源/配置（game 6f587、config 1223g、resources 4dec12、21 个 0.1.83 新 UI 等）+ 冬至活动（6101–6110）；新包内置 settings 的 bundleVers 全部同步 0.1.83 最新版本（旧包内置 settings 固定加载旧 main 6585a，导致登录界面一直是老版，本包已修复）。未签名需重签；覆盖安装请先删除旧版。SHA-256 bbe9429853e61d17790f038959660ecedff34730faea0b0bd5854afc9a4fc204；CFBundleVersion=17；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.83 完整版（镜像服 b18）：指向新服务器 36.139.112.191:8088 的全新客户端（内置 main 8ca0r / game 6f589）；0.1.83 全套最新资源/UI/配置 + 冬至活动（6101–6110）。未签名需重签；覆盖安装请先删除旧版。SHA-256 7b31a4a53cc9eadf767f1da91b71a177d0ea628ff11b94eb8a8a418f2b0f3529；CFBundleVersion=18；BundleID com.hortor.abandonedplace.pvt。</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedPlace/releases/download/pvt-v1.0.16-b17-083/yqzd_pvt_v1.0.16_b17_083.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedPlace/releases/download/v1.0.16-b18-083/AbandonedPlace_v1.0.16_b18_083.ipa</string>
 			<key>icon</key>
-			<string>https://gm888888456.github.io/SoftwareUpdate/icons/yqzd-icon-120.png</string>
+			<string>https://gm888888456.github.io/SoftwareUpdate/icons/abandonedplace-icon-120.png</string>
 			<key>iconUrl</key>
-			<string>https://gm888888456.github.io/SoftwareUpdate/icons/yqzd-icon-120.png</string>
+			<string>https://gm888888456.github.io/SoftwareUpdate/icons/abandonedplace-icon-120.png</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedPlace/releases/download/pvt-v1.0.16-b17-083/yqzd_pvt_v1.0.16_b17_083.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedPlace/releases/download/v1.0.16-b18-083/AbandonedPlace_v1.0.16_b18_083.ipa</string>
 			<key>name</key>
-			<string>遗弃之地 0.1.83 完整版（私服）</string>
+			<string>遗弃之地 0.1.83 完整版（镜像服）</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>version</key>
