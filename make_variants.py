@@ -18,7 +18,7 @@ import plistlib
 from build_source import APPS, PAGES_BASE
 
 TINT = "E74C3C"
-DATE_ISO = "2026-12-30T10:58:00+08:00"
+DATE_ISO = "2026-12-30T11:35:00+08:00"
 SOURCE_URL = f"{PAGES_BASE}/source.json"
 
 
