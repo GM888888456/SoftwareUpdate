@@ -41,20 +41,20 @@ APPS = [
     # ================= 分类：工具 =================
     {
         "name": "DeepSeek Harness",
-        "version": "0.3.3",          # CFBundleShortVersionString
-        "build": "5",                 # CFBundleVersion
+        "version": "0.3.4",          # CFBundleShortVersionString
+        "build": "6",                 # CFBundleVersion
         "bid": "online.xkit.harness",
         "icon": f"{PAGES_BASE}/icons/dsh-icon-120.png",
         "desc": ("DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；"
                  "多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。"
-                 "v0.3.3 顶部保留系统安全区（灵动岛下方），底部忽略安全区铺满到屏幕底。"
+                 "v0.3.4 回退原版安全区行为（尊重系统安全区）+ 页面改白底，与 DSH 界面同色。"
                  "一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。"
-                 "SHA-256 935c8471cb9ba31d2afd74aaa9cbffd58380984bf7a07fceb6367426cc201634。"),
-        "ipa": "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-16/DeepSeekHarness.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-16/DeepSeekHarness.ipa",
-        "size": "311KB",
-        "size_bytes": 318416,
-        "changelog": ("v0.3.3（build 5）：顶部保留系统安全区（内容从灵动岛下方开始），底部忽略安全区铺满到屏幕底；配合 DSH 页面顶部 env(safe-area-inset-top) 让位。SHA-256 935c8471cb9ba31d2afd74aaa9cbffd58380984bf7a07fceb6367426cc201634；覆盖安装无需删旧版。"),
+                 "SHA-256 a8f015c2790b87762e5e91ddfee414bf37aab5547582802ba6004fdd2a4a0780。"),
+        "ipa": "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-17/DeepSeekHarness.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-17/DeepSeekHarness.ipa",
+        "size": "310KB",
+        "size_bytes": 317146,
+        "changelog": ("v0.3.4（build 6）：回退到原版安全区行为（WKWebView 尊重系统安全区，去掉 ignoresSafeArea 与 viewport-fit 注入）；页面底色改白与 DSH 界面同色。SHA-256 a8f015c2790b87762e5e91ddfee414bf37aab5547582802ba6004fdd2a4a0780；覆盖安装无需删旧版。"),
         "author": "GM888888456",
         "category": "工具",
         "min_os": "17.0",
