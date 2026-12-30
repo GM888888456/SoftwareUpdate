@@ -30,25 +30,25 @@
 		<key>bundleIdentifier</key>
 		<string>online.xkit.harness</string>
 		<key>desc</key>
-		<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.2 全屏 WKWebView（忽略安全区）并注入 viewport-fit=cover，去掉上下状态栏/底部白边。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 2f0aff270de5e55bb1f549ac21039f13fc72b4b61eb01acd527d8842ff8c141e。</string>
+		<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.3 顶部保留系统安全区（灵动岛下方），底部忽略安全区铺满到屏幕底。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 935c8471cb9ba31d2afd74aaa9cbffd58380984bf7a07fceb6367426cc201634。</string>
 		<key>description</key>
-		<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.2 全屏 WKWebView（忽略安全区）并注入 viewport-fit=cover，去掉上下状态栏/底部白边。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 2f0aff270de5e55bb1f549ac21039f13fc72b4b61eb01acd527d8842ff8c141e。</string>
+		<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.3 顶部保留系统安全区（灵动岛下方），底部忽略安全区铺满到屏幕底。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 935c8471cb9ba31d2afd74aaa9cbffd58380984bf7a07fceb6367426cc201634。</string>
 		<key>downloadUrl</key>
-		<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-15/DeepSeekHarness.ipa</string>
+		<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-16/DeepSeekHarness.ipa</string>
 		<key>icon</key>
 		<string>https://gm888888456.github.io/SoftwareUpdate/icons/dsh-icon-120.png</string>
 		<key>iconUrl</key>
 		<string>https://gm888888456.github.io/SoftwareUpdate/icons/dsh-icon-120.png</string>
 		<key>ipa</key>
-		<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-15/DeepSeekHarness.ipa</string>
+		<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-16/DeepSeekHarness.ipa</string>
 		<key>name</key>
 		<string>DeepSeek Harness</string>
 		<key>size</key>
 		<string>311KB</string>
 		<key>version</key>
-		<string>0.3.2</string>
+		<string>0.3.3</string>
 		<key>versionName</key>
-		<string>0.3.2</string>
+		<string>0.3.3</string>
 	</dict>
 </array>
 </plist>
