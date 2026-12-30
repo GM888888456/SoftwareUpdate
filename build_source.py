@@ -41,23 +41,20 @@ APPS = [
     # ================= 分类：工具 =================
     {
         "name": "DeepSeek Harness",
-        "version": "0.3.1",          # CFBundleShortVersionString
-        "build": "3",                 # CFBundleVersion
+        "version": "0.3.2",          # CFBundleShortVersionString
+        "build": "4",                 # CFBundleVersion
         "bid": "online.xkit.harness",
         "icon": f"{PAGES_BASE}/icons/dsh-icon-120.png",
         "desc": ("DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；"
                  "多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。"
-                 "v0.3.1 修复主题桥自激循环（耗电 75%/小时、发热、卡顿的根因）。"
+                 "v0.3.2 全屏 WKWebView（忽略安全区）并注入 viewport-fit=cover，去掉上下状态栏/底部白边。"
                  "一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。"
-                 "SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e。"),
-        "ipa": "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-12/DeepSeekHarness.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-12/DeepSeekHarness.ipa",
-        "size": "310KB",
-        "size_bytes": 317145,
-        "changelog": ("v0.3.1（build 3）：修复主题桥双侧自激循环——native 无条件 evaluateJavaScript 推主题、"
-                      "页面 MutationObserver 回传、@Published 无同值短路再推，实测每秒上万次往返，"
-                      "导致发热卡顿、1 小时掉 75% 电；本次全部加幂等守卫（桥写入/回声忽略/监听收窄到自有属性）。"
-                      "SHA-256 63503cb30ac98906b43dff259618784e38937a7c1f009850a68f376cb7c1bd8e；覆盖安装无需删旧版。"),
+                 "SHA-256 2f0aff270de5e55bb1f549ac21039f13fc72b4b61eb01acd527d8842ff8c141e。"),
+        "ipa": "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-15/DeepSeekHarness.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-15/DeepSeekHarness.ipa",
+        "size": "311KB",
+        "size_bytes": 318458,
+        "changelog": ("v0.3.2（build 4）：全屏 WKWebView——忽略安全区让网页铺满整个屏幕，去掉上下状态栏/底部白边；注入 viewport-fit=cover 让页面可用 env(safe-area-inset-*)。SHA-256 2f0aff270de5e55bb1f549ac21039f13fc72b4b61eb01acd527d8842ff8c141e；覆盖安装无需删旧版。"),
         "author": "GM888888456",
         "category": "工具",
         "min_os": "17.0",

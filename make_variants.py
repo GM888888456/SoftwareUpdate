@@ -18,7 +18,7 @@ import plistlib
 from build_source import APPS, PAGES_BASE
 
 TINT = "E74C3C"
-DATE_ISO = "2026-12-29T07:40:00+08:00"
+DATE_ISO = "2026-12-30T08:12:00+08:00"
 SOURCE_URL = f"{PAGES_BASE}/source.json"
 
 
@@ -113,7 +113,7 @@ def main():
                    "apps": [qnq_app(a) for a in APPS],
                    "news": [{"title": "源更新",
                              "content": "；".join(a["name"] + " " + a["version"] for a in APPS),
-                             "time": "2026-12-29"}]},
+                             "time": "2026-12-30"}]},
                   f, ensure_ascii=False, indent=4)
         f.write("\n")
 
