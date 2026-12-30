@@ -6,7 +6,7 @@
             "name": "遗弃之地 0.1.83 完整版（镜像服）",
             "type": "4",
             "version": "0.1.83",
-            "versionDate": "2026-12-30T09:56:00+08:00",
+            "versionDate": "2026-12-30T10:58:00+08:00",
             "versionDescription": "b18（0.1.83 完整版）：服务器迁至 36.139.112.191:8088（客户端内置地址同步更新），bundleID 改为 com.hortor.abandonedplace.pvt，构建号 18；其余同 b17（新登录界面 + 整套 0.1.83 资源/配置/冬至活动）。未签名需重签；覆盖安装请先删除旧版。SHA-256 7b31a4a53cc9eadf767f1da91b71a177d0ea628ff11b94eb8a8a418f2b0f3529。",
             "bundleId": "com.hortor.abandonedplace.pvt",
             "icon": "https://gm888888456.github.io/SoftwareUpdate/icons/abandonedplace-icon-120.png",
@@ -18,21 +18,21 @@
         {
             "name": "DeepSeek Harness",
             "type": "4",
-            "version": "0.3.5",
-            "versionDate": "2026-12-30T09:56:00+08:00",
-            "versionDescription": "v0.3.5（build 7）：全屏适配（学 AstrBot iOS）——顶部保留系统安全区（内容从灵动岛下方开始），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22；覆盖安装无需删旧版。",
+            "version": "0.3.7",
+            "versionDate": "2026-12-30T10:58:00+08:00",
+            "versionDescription": "v0.3.7（build 9）：全屏 ignoresSafeArea（全边）+ 注入 viewport-fit=cover，DSH 网页用 env(safe-area-inset-*) 适配灵动岛/底部指示条；顶部背景色跟随页面底色 #fbf1ed。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3；覆盖安装无需删旧版。",
             "bundleId": "online.xkit.harness",
             "icon": "https://gm888888456.github.io/SoftwareUpdate/icons/dsh-icon-120.png",
-            "downUrl": "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa",
+            "downUrl": "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa",
             "minIos": "17.0",
-            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa",
-            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa"
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa"
         }
     ],
     "news": [
         {
             "title": "源更新",
-            "content": "遗弃之地 0.1.83 完整版（镜像服） 0.1.83；DeepSeek Harness 0.3.5",
+            "content": "遗弃之地 0.1.83 完整版（镜像服） 0.1.83；DeepSeek Harness 0.3.7",
             "time": "2026-12-30"
         }
     ]

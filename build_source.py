@@ -41,20 +41,20 @@ APPS = [
     # ================= 分类：工具 =================
     {
         "name": "DeepSeek Harness",
-        "version": "0.3.5",          # CFBundleShortVersionString
-        "build": "7",                 # CFBundleVersion
+        "version": "0.3.7",          # CFBundleShortVersionString
+        "build": "9",                 # CFBundleVersion
         "bid": "online.xkit.harness",
         "icon": f"{PAGES_BASE}/icons/dsh-icon-120.png",
         "desc": ("DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；"
                  "多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。"
-                 "v0.3.5 全屏适配（学 AstrBot iOS）：顶部保留系统安全区（灵动岛下方），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。"
+                 "v0.3.7 全屏 ignoresSafeArea 全边 + 注入 viewport-fit=cover，DSH 页面用 env(safe-area-inset-*) 自己做手机适配。"
                  "一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。"
-                 "SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22。"),
-        "ipa": "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa",
+                 "SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3。"),
+        "ipa": "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa",
         "size": "310KB",
-        "size_bytes": 317972,
-        "changelog": ("v0.3.5（build 7）：全屏适配（学 AstrBot iOS）——顶部保留系统安全区（内容从灵动岛下方开始），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22；覆盖安装无需删旧版。"),
+        "size_bytes": 318719,
+        "changelog": ("v0.3.7（build 9）：全屏 ignoresSafeArea（全边）+ 注入 viewport-fit=cover，DSH 网页用 env(safe-area-inset-*) 适配灵动岛/底部指示条；顶部背景色跟随页面底色 #fbf1ed。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3；覆盖安装无需删旧版。"),
         "author": "GM888888456",
         "category": "工具",
         "min_os": "17.0",

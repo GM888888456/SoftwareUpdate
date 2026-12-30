@@ -51,7 +51,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+					<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 				</dict>
 				<dict>
 					<key>kind</key>
@@ -75,7 +75,7 @@
 				<key>bundle-identifier</key>
 				<string>online.xkit.harness</string>
 				<key>bundle-version</key>
-				<string>0.3.5</string>
+				<string>0.3.7</string>
 				<key>kind</key>
 				<string>software</string>
 				<key>subtitle</key>

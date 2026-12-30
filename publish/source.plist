@@ -102,13 +102,13 @@
 			<key>appSize</key>
 			<string>310KB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>7</string>
+			<string>9</string>
 			<key>buildVersion</key>
-			<string>7</string>
+			<string>9</string>
 			<key>bundleID</key>
 			<string>online.xkit.harness</string>
 			<key>bundleId</key>
@@ -120,23 +120,23 @@
 			<key>category</key>
 			<string>工具</string>
 			<key>changelog</key>
-			<string>v0.3.5（build 7）：全屏适配（学 AstrBot iOS）——顶部保留系统安全区（内容从灵动岛下方开始），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22；覆盖安装无需删旧版。</string>
+			<string>v0.3.7（build 9）：全屏 ignoresSafeArea（全边）+ 注入 viewport-fit=cover，DSH 网页用 env(safe-area-inset-*) 适配灵动岛/底部指示条；顶部背景色跟随页面底色 #fbf1ed。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3；覆盖安装无需删旧版。</string>
 			<key>desc</key>
-			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.5 全屏适配（学 AstrBot iOS）：顶部保留系统安全区（灵动岛下方），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22。</string>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.7 全屏 ignoresSafeArea 全边 + 注入 viewport-fit=cover，DSH 页面用 env(safe-area-inset-*) 自己做手机适配。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3。</string>
 			<key>description</key>
-			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.5 全屏适配（学 AstrBot iOS）：顶部保留系统安全区（灵动岛下方），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22。</string>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.7 全屏 ignoresSafeArea 全边 + 注入 viewport-fit=cover，DSH 页面用 env(safe-area-inset-*) 自己做手机适配。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>fileSize</key>
 			<string>310KB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/SoftwareUpdate/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -146,11 +146,11 @@
 			<key>identifier</key>
 			<string>online.xkit.harness</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>minOSVersion</key>
 			<string>17.0</string>
 			<key>minimumOSVersion</key>
@@ -158,31 +158,31 @@
 			<key>name</key>
 			<string>DeepSeek Harness</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>v0.3.5（build 7）：全屏适配（学 AstrBot iOS）——顶部保留系统安全区（内容从灵动岛下方开始），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22；覆盖安装无需删旧版。</string>
+			<string>v0.3.7（build 9）：全屏 ignoresSafeArea（全边）+ 注入 viewport-fit=cover，DSH 网页用 env(safe-area-inset-*) 适配灵动岛/底部指示条；顶部背景色跟随页面底色 #fbf1ed。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3；覆盖安装无需删旧版。</string>
 			<key>size</key>
 			<string>310KB</string>
 			<key>sizeText</key>
 			<string>310KB</string>
 			<key>summary</key>
-			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.5 全屏适配（学 AstrBot iOS）：顶部保留系统安全区（灵动岛下方），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22。</string>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.7 全屏 ignoresSafeArea 全边 + 注入 viewport-fit=cover，DSH 页面用 env(safe-area-inset-*) 自己做手机适配。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3。</string>
 			<key>title</key>
 			<string>DeepSeek Harness</string>
 			<key>update</key>
-			<string>v0.3.5（build 7）：全屏适配（学 AstrBot iOS）——顶部保留系统安全区（内容从灵动岛下方开始），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22；覆盖安装无需删旧版。</string>
+			<string>v0.3.7（build 9）：全屏 ignoresSafeArea（全边）+ 注入 viewport-fit=cover，DSH 网页用 env(safe-area-inset-*) 适配灵动岛/底部指示条；顶部背景色跟随页面底色 #fbf1ed。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3；覆盖安装无需删旧版。</string>
 			<key>updateDescription</key>
-			<string>v0.3.5（build 7）：全屏适配（学 AstrBot iOS）——顶部保留系统安全区（内容从灵动岛下方开始），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22；覆盖安装无需删旧版。</string>
+			<string>v0.3.7（build 9）：全屏 ignoresSafeArea（全边）+ 注入 viewport-fit=cover，DSH 网页用 env(safe-area-inset-*) 适配灵动岛/底部指示条；顶部背景色跟随页面底色 #fbf1ed。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3；覆盖安装无需删旧版。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>version</key>
-			<string>0.3.5</string>
+			<string>0.3.7</string>
 			<key>versionName</key>
-			<string>0.3.5</string>
+			<string>0.3.7</string>
 			<key>whatsNew</key>
-			<string>v0.3.5（build 7）：全屏适配（学 AstrBot iOS）——顶部保留系统安全区（内容从灵动岛下方开始），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22；覆盖安装无需删旧版。</string>
+			<string>v0.3.7（build 9）：全屏 ignoresSafeArea（全边）+ 注入 viewport-fit=cover，DSH 网页用 env(safe-area-inset-*) 适配灵动岛/底部指示条；顶部背景色跟随页面底色 #fbf1ed。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3；覆盖安装无需删旧版。</string>
 		</dict>
 	</array>
 	<key>apps</key>
@@ -285,13 +285,13 @@
 			<key>appSize</key>
 			<string>310KB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>7</string>
+			<string>9</string>
 			<key>buildVersion</key>
-			<string>7</string>
+			<string>9</string>
 			<key>bundleID</key>
 			<string>online.xkit.harness</string>
 			<key>bundleId</key>
@@ -303,23 +303,23 @@
 			<key>category</key>
 			<string>工具</string>
 			<key>changelog</key>
-			<string>v0.3.5（build 7）：全屏适配（学 AstrBot iOS）——顶部保留系统安全区（内容从灵动岛下方开始），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22；覆盖安装无需删旧版。</string>
+			<string>v0.3.7（build 9）：全屏 ignoresSafeArea（全边）+ 注入 viewport-fit=cover，DSH 网页用 env(safe-area-inset-*) 适配灵动岛/底部指示条；顶部背景色跟随页面底色 #fbf1ed。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3；覆盖安装无需删旧版。</string>
 			<key>desc</key>
-			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.5 全屏适配（学 AstrBot iOS）：顶部保留系统安全区（灵动岛下方），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22。</string>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.7 全屏 ignoresSafeArea 全边 + 注入 viewport-fit=cover，DSH 页面用 env(safe-area-inset-*) 自己做手机适配。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3。</string>
 			<key>description</key>
-			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.5 全屏适配（学 AstrBot iOS）：顶部保留系统安全区（灵动岛下方），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22。</string>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.7 全屏 ignoresSafeArea 全边 + 注入 viewport-fit=cover，DSH 页面用 env(safe-area-inset-*) 自己做手机适配。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>fileSize</key>
 			<string>310KB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/SoftwareUpdate/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -329,11 +329,11 @@
 			<key>identifier</key>
 			<string>online.xkit.harness</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>minOSVersion</key>
 			<string>17.0</string>
 			<key>minimumOSVersion</key>
@@ -341,31 +341,31 @@
 			<key>name</key>
 			<string>DeepSeek Harness</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>v0.3.5（build 7）：全屏适配（学 AstrBot iOS）——顶部保留系统安全区（内容从灵动岛下方开始），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22；覆盖安装无需删旧版。</string>
+			<string>v0.3.7（build 9）：全屏 ignoresSafeArea（全边）+ 注入 viewport-fit=cover，DSH 网页用 env(safe-area-inset-*) 适配灵动岛/底部指示条；顶部背景色跟随页面底色 #fbf1ed。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3；覆盖安装无需删旧版。</string>
 			<key>size</key>
 			<string>310KB</string>
 			<key>sizeText</key>
 			<string>310KB</string>
 			<key>summary</key>
-			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.5 全屏适配（学 AstrBot iOS）：顶部保留系统安全区（灵动岛下方），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22。</string>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.7 全屏 ignoresSafeArea 全边 + 注入 viewport-fit=cover，DSH 页面用 env(safe-area-inset-*) 自己做手机适配。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3。</string>
 			<key>title</key>
 			<string>DeepSeek Harness</string>
 			<key>update</key>
-			<string>v0.3.5（build 7）：全屏适配（学 AstrBot iOS）——顶部保留系统安全区（内容从灵动岛下方开始），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22；覆盖安装无需删旧版。</string>
+			<string>v0.3.7（build 9）：全屏 ignoresSafeArea（全边）+ 注入 viewport-fit=cover，DSH 网页用 env(safe-area-inset-*) 适配灵动岛/底部指示条；顶部背景色跟随页面底色 #fbf1ed。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3；覆盖安装无需删旧版。</string>
 			<key>updateDescription</key>
-			<string>v0.3.5（build 7）：全屏适配（学 AstrBot iOS）——顶部保留系统安全区（内容从灵动岛下方开始），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22；覆盖安装无需删旧版。</string>
+			<string>v0.3.7（build 9）：全屏 ignoresSafeArea（全边）+ 注入 viewport-fit=cover，DSH 网页用 env(safe-area-inset-*) 适配灵动岛/底部指示条；顶部背景色跟随页面底色 #fbf1ed。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3；覆盖安装无需删旧版。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa</string>
 			<key>version</key>
-			<string>0.3.5</string>
+			<string>0.3.7</string>
 			<key>versionName</key>
-			<string>0.3.5</string>
+			<string>0.3.7</string>
 			<key>whatsNew</key>
-			<string>v0.3.5（build 7）：全屏适配（学 AstrBot iOS）——顶部保留系统安全区（内容从灵动岛下方开始），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22；覆盖安装无需删旧版。</string>
+			<string>v0.3.7（build 9）：全屏 ignoresSafeArea（全边）+ 注入 viewport-fit=cover，DSH 网页用 env(safe-area-inset-*) 适配灵动岛/底部指示条；顶部背景色跟随页面底色 #fbf1ed。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3；覆盖安装无需删旧版。</string>
 		</dict>
 	</array>
 	<key>name</key>

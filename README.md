@@ -29,10 +29,10 @@
 | 应用 | 版本 | Bundle ID | 大小 | IPA |
 |---|---|---|---|---|
 | 遗弃之地 0.1.83 完整版（镜像服）· 游戏 | 0.1.83 (build 18 · 未签名需重签) | com.hortor.abandonedplace.pvt | 36MB | [AbandonedPlace_v1.0.16_b18_083.ipa](https://github.com/GM888888456/AbandonedPlace/releases/download/v1.0.16-b18-083/AbandonedPlace_v1.0.16_b18_083.ipa) |
-| DeepSeek Harness（复刻版）· 工具 | 0.3.5 (build 7) | online.xkit.harness | 311KB | [DeepSeekHarness.ipa](https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa) |
+| DeepSeek Harness（复刻版）· 工具 | 0.3.7 (build 9) | online.xkit.harness | 311KB | [DeepSeekHarness.ipa](https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-19/DeepSeekHarness.ipa) |
 
 > 遗弃之地 0.1.83 完整版（b18）：指向新服务器 36.139.112.191:8088 的全新客户端（内置 main 8ca0r / game 6f589）；0.1.83 全套 0.1.83 资源/UI/配置 + 冬至活动（6101–6110）；内置 settings 的 bundleVers 同步最新；未签名包需重签；覆盖安装请先删除旧版。SHA-256 7b31a4a53cc9eadf767f1da91b71a177d0ea628ff11b94eb8a8a418f2b0f3529。
-> DeepSeek Harness 0.3.5（build 7）：全屏适配 —— 顶部保留系统安全区（灵动岛下方），底部铺满；arm64，iOS 17+。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22。
+> DeepSeek Harness 0.3.7（build 9）：全屏 + viewport-fit=cover，由 DSH 网页用 env(safe-area-inset-*) 适配手机；arm64，iOS 17+。SHA-256 8414fc5b1ab5f902fa7831e06e3e02772e0677a8ea557f72352fc6e8ddf127e3。
 
 ## 下载链接说明
 
