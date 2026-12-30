@@ -53,7 +53,7 @@ APPS = [
         "ipa": "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-21/DeepSeekHarness.ipa",
         "proxy": GH_PROXY + "https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-21/DeepSeekHarness.ipa",
         "size": "310KB",
-        "size_bytes": 318719,
+        "size_bytes": 317146,
         "changelog": ("v0.3.8（build 10）：回退到原版安全区行为（WKWebView 尊重系统安全区，去掉 ignoresSafeArea 与 viewport-fit 注入）。SHA-256 ad9d1c21cb595ff2b8a2a03cf49be5343a5418707ab9d2f5598d994461989c36；覆盖安装无需删旧版。"),
         "author": "GM888888456",
         "category": "工具",
