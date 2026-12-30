@@ -30,25 +30,25 @@
 		<key>bundleIdentifier</key>
 		<string>online.xkit.harness</string>
 		<key>desc</key>
-		<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.4 回退原版安全区行为（尊重系统安全区）+ 页面改白底，与 DSH 界面同色。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 a8f015c2790b87762e5e91ddfee414bf37aab5547582802ba6004fdd2a4a0780。</string>
+		<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.5 全屏适配（学 AstrBot iOS）：顶部保留系统安全区（灵动岛下方），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22。</string>
 		<key>description</key>
-		<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.4 回退原版安全区行为（尊重系统安全区）+ 页面改白底，与 DSH 界面同色。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 a8f015c2790b87762e5e91ddfee414bf37aab5547582802ba6004fdd2a4a0780。</string>
+		<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。v0.3.5 全屏适配（学 AstrBot iOS）：顶部保留系统安全区（灵动岛下方），底部 ignoresSafeArea(.container, edges: .bottom) 铺满屏幕。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。SHA-256 c773dcea21ca6cab6a9e71f7a605d6d050ed2db4d3f054bed645fe1653939e22。</string>
 		<key>downloadUrl</key>
-		<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-17/DeepSeekHarness.ipa</string>
+		<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
 		<key>icon</key>
 		<string>https://gm888888456.github.io/SoftwareUpdate/icons/dsh-icon-120.png</string>
 		<key>iconUrl</key>
 		<string>https://gm888888456.github.io/SoftwareUpdate/icons/dsh-icon-120.png</string>
 		<key>ipa</key>
-		<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-17/DeepSeekHarness.ipa</string>
+		<string>https://github.com/GM888888456/DeepSeekHarness/releases/download/ipa-build-18/DeepSeekHarness.ipa</string>
 		<key>name</key>
 		<string>DeepSeek Harness</string>
 		<key>size</key>
 		<string>310KB</string>
 		<key>version</key>
-		<string>0.3.4</string>
+		<string>0.3.5</string>
 		<key>versionName</key>
-		<string>0.3.4</string>
+		<string>0.3.5</string>
 	</dict>
 </array>
 </plist>
